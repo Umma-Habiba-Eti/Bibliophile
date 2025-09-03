@@ -3,7 +3,7 @@ import 'package:http/http.dart' as http;
 
 class AIService {
   final String apiKey =
-      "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"; // 🔒 Store securely
+      "sk-........"; // 🔒 Store securely
 
   Future<String> askAI(String prompt) async {
     final response = await http.post(
