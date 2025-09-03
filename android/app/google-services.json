@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "919705575576",
+    "project_id": "book-bari",
+    "storage_bucket": "book-bari.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:919705575576:android:715c8ff32bb9386d53b0ed",
+        "android_client_info": {
+          "package_name": "com.example.bangla_book"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAITpr-VSyGGT9zR6jix-Qm5fZ6bAXHYY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
